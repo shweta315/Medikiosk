@@ -30,9 +30,9 @@ export const dict = {
 
   // ---- Hero ----
   heroEyebrow: {
-    hi: "SIH 2026 · रुग्ण केस-टेकिंग सॉफ़्टवेयर",
-    mr: "SIH 2026 · रुग्ण केस-टेकिंग सॉफ्टवेअर",
-    en: "SIH 2026 · Patient Case-Taking Software",
+    hi: " रुग्ण केस-टेकिंग सॉफ़्टवेयर",
+    mr: " रुग्ण केस-टेकिंग सॉफ्टवेअर",
+    en: " Patient Case-Taking Software",
   },
   heroTitle: {
     hi: "डॉक्टर तक पहुँचने से पहले, मरीज़ की पूरी कहानी तैयार",
