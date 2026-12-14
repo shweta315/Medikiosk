@@ -240,9 +240,9 @@ export const dict = {
 
   // ---- Footer ----
   footerNote: {
-    hi: "यह एक स्मार्ट इंडिया हैकाथॉन 2026 प्रदर्शन प्रोटोटाइप है — SIH26047 हेतु। वास्तविक अस्पताल परिनियोजन हेतु नैदानिक सत्यापन, सुरक्षा अंकेक्षण व ABDM/HIS एकीकरण आवश्यक है।",
-    mr: "हा स्मार्ट इंडिया हॅकाथॉन 2026 प्रात्यक्षिक प्रोटोटाइप आहे — SIH26047 साठी. प्रत्यक्ष रुग्णालय अंमलबजावणीसाठी नैदानिक सत्यापन, सुरक्षा तपासणी व ABDM/HIS एकत्रीकरण आवश्यक आहे.",
-    en: "This is a Smart India Hackathon 2026 demonstration prototype for SIH26047. Real hospital deployment would require clinical validation, security audit, and ABDM/HIS integration.",
+    hi: "यह एक हैकाथॉन 2026 प्रदर्शन प्रोटोटाइप है —  हेतु। वास्तविक अस्पताल परिनियोजन हेतु नैदानिक सत्यापन, सुरक्षा अंकेक्षण व ABDM/HIS एकीकरण आवश्यक है।",
+    mr: "हा हॅकाथॉन 2026 प्रात्यक्षिक प्रोटोटाइप आहे — साठी. प्रत्यक्ष रुग्णालय अंमलबजावणीसाठी नैदानिक सत्यापन, सुरक्षा तपासणी व ABDM/HIS एकत्रीकरण आवश्यक आहे.",
+    en: "This Hackathon 2026 demonstration prototype for Vyom. Real hospital deployment would require clinical validation, security audit, and ABDM/HIS integration.",
   },
 };
 
