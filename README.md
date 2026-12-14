@@ -1,6 +1,6 @@
 # MediKiosk 
 
-**Status: Prototype /  (not a production hospital platform)
+**Status: Prototype (not a production hospital platform)**
 
 AI-assisted patient case-taking and hospital workflow prototype, built for
 Vyom-National level Hakathon.
