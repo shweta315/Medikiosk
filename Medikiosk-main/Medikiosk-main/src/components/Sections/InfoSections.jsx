@@ -103,7 +103,7 @@ export function SiteFooter() {
             </span>
             <span className="brand-hi" style={{ color: "#F6F3EC" }}>{tr("brandName")}</span>
           </div>
-          <span className="footer-ps">SIH26047 · Patient Case-Taking Software</span>
+          <span className="footer-ps"> · Patient Case-Taking Software</span>
         </div>
         <hr className="rule" style={{ borderColor: "#2A4B44", margin: "20px 0" }} />
         <p className="footer-note">{tr("footerNote")}</p>
