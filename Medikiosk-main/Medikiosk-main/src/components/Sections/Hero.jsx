@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="hero">
       <div className="container hero-grid">
         <div className="hero-copy scroll-fade">
-          <div className="eyebrow-line">SIH 2026 · Patient Case-Taking Software</div>
+          <div className="eyebrow-line">2026 · Patient Case-Taking Software</div>
           <h1 className="hero-title">Complete patient history before the doctor consultation.</h1>
           <p className="hero-sub">AI-assisted multilingual case taking, medical-document digitization and hospital triage in one reliable workflow.</p>
 
