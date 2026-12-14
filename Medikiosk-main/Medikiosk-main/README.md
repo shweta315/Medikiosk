@@ -1,9 +1,8 @@
-# MediKiosk — SIH26047
+# MediKiosk
 
-**Status: Prototype / SIH Demonstration** (not a production hospital platform)
+**Status: Prototype** (not a production hospital platform)
 
-AI-assisted patient case-taking and hospital workflow prototype, built for
-Smart India Hackathon 2026, problem statement **SIH26047**.
+AI-assisted patient case-taking and hospital workflow prototype, built for Vyom-national level hakathon.
 
 ## Purpose
 
@@ -104,7 +103,7 @@ All patient and doctor data in the app is fictional demo data
 no real names, ABHA numbers, phone numbers, or medical records are used
 anywhere in the source.
 
-## SIH Demo Guide
+## Demo Guide
 
 Recommended order, using **Reset Demo** (War Room / Shift+Alt+W) before
 starting:
@@ -167,7 +166,7 @@ Documented honestly, not hidden or exaggerated:
 
 ## Final Product Status
 
-**Prototype / SIH Demonstration.** This is not a production hospital
+**Prototype** This is not a production hospital
 platform: it has no backend, no authentication, and no live external
 integrations. Real deployment would require clinical validation, a
 security audit, genuine authentication/RBAC, and certified ABDM/HIS
