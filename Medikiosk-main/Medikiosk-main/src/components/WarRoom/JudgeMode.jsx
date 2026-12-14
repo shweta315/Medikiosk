@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { generateFHIRBundle } from "../../services/fhirExport.js";
 
-// Step 10 — SIH Judge Mode. This is a read-only explanation/evidence layer
+// Step 10 —  Judge Mode. This is a read-only explanation/evidence layer
 // built entirely from state that already exists in DemoContext (`cases`).
 // It makes zero AI calls, zero external calls, and never mutates case
 // state — it only renders what already happened.
@@ -51,10 +51,10 @@ export default function JudgeMode({ cases, setActivePortal, close }) {
   const goto = (delta) => { const next = SECTIONS[idx + delta]; if (next) setSection(next.id); };
 
   return (
-    <div className="war-room-overlay" role="dialog" aria-label="SIH Judge Mode">
+    <div className="war-room-overlay" role="dialog" aria-label=" Judge Mode">
       <div className="war-room-panel judge-panel">
         <header className="war-room-header">
-          <div><strong>SIH JUDGE MODE</strong><span>MediKiosk · SIH26047 · Presentation &amp; Evidence Layer</span></div>
+          <div><strong> JUDGE MODE</strong><span>MediKiosk  · Presentation &amp; Evidence Layer</span></div>
           <button className="war-room-close" onClick={close} aria-label="Close Judge Mode">×</button>
         </header>
         <nav className="war-room-tabs judge-tabs">
