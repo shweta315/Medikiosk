@@ -104,7 +104,7 @@ All patient and doctor data in the app is fictional demo data
 no real names, ABHA numbers, phone numbers, or medical records are used
 anywhere in the source.
 
-## SIH Demo Guide
+##Demo Guide
 
 Recommended order, using **Reset Demo** (War Room / Shift+Alt+W) before
 starting:
